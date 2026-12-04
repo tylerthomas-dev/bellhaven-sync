@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# runtime scratch (the ledger data/state.json and data/last_run.json ARE committed)
+data/*.lock
+data/*.tmp
+data/sync.log

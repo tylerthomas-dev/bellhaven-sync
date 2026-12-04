@@ -1,0 +1,58 @@
+# Daily ownership sync.
+# Runs the pipeline (scrape -> match -> queue proposals). It NEVER writes to the CRM:
+# writes only happen when a reviewer approves a proposal in the local review app.
+#
+# State: data/state.json is the decision ledger. The job commits it back so the next
+# run (and the reviewer, after `git pull`) sees what was already decided. Re-runs are
+# safe: decided proposals are never re-queued.
+#
+# Setup: Settings -> Secrets and variables -> Actions -> New secret CRM_TOKEN.
+name: Daily Bellhaven ownership sync
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # every day 10:17 UTC (~5am Eastern), before reps start
+  workflow_dispatch: {}      # manual "Run workflow" button
+
+permissions:
+  contents: write            # needed to commit the ledger back
+
+concurrency:
+  group: bellhaven-sync      # never two runs at once
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit + end-to-end tests (local mock, no network)
+        run: python -m unittest discover -s tests -t .
+
+      - name: Scrape, match and queue proposals (read-only against the CRM)
+        env:
+          CRM_TOKEN: ${{ secrets.CRM_TOKEN }}
+        run: |
+          if [ -z "$CRM_TOKEN" ]; then
+            echo "CRM_TOKEN secret not set; skipping the live run."
+            exit 0
+          fi
+          python -m bellhaven run
+
+      - name: Commit the decision ledger
+        run: |
+          git config user.name  "bellhaven-sync-bot"
+          git config user.email "bellhaven-sync-bot@users.noreply.github.com"
+          git add data/state.json data/last_run.json
+          if git diff --cached --quiet; then
+            echo "No ledger changes."
+          else
+            git commit -m "Daily sync $(date -u +%F): ledger update"
+            git push
+          fi

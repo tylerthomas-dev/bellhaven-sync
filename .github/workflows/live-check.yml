@@ -1,0 +1,42 @@
+# Read-only check against the live sandbox: runs on every push to main and on demand.
+# doctor (API access + detected field names) and run (scrape + match + queue proposals).
+# Never writes to the CRM and never commits; results are uploaded as a workflow artifact.
+name: Live check (read-only)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests (local mock)
+        run: python -m unittest discover -s tests -t .
+      - name: Doctor (live API, read-only)
+        env:
+          CRM_TOKEN: ${{ secrets.CRM_TOKEN }}
+          DATA_DIR: ci-data
+        run: |
+          if [ -z "$CRM_TOKEN" ]; then echo "CRM_TOKEN not set; skipping."; exit 0; fi
+          python -m bellhaven doctor
+      - name: Run + report (live, read-only)
+        env:
+          CRM_TOKEN: ${{ secrets.CRM_TOKEN }}
+          DATA_DIR: ci-data
+        run: |
+          if [ -z "$CRM_TOKEN" ]; then exit 0; fi
+          python -m bellhaven run
+          python -m bellhaven report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-check
+          path: ci-data/
+          if-no-files-found: ignore

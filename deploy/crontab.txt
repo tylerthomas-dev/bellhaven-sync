@@ -1,0 +1,11 @@
+# Alternative to the GitHub Action: run on the reviewer's own machine, sharing the
+# same local ledger (data/state.json) as the review app.
+#
+# macOS / Linux  (crontab -e), daily at 06:17 local time:
+17 6 * * * cd /path/to/bellhaven-sync && /usr/bin/env python3 -m bellhaven run >> data/sync.log 2>&1
+#
+# Windows (Task Scheduler), one command in a terminal:
+#   schtasks /Create /SC DAILY /ST 06:17 /TN "Bellhaven sync" /TR "cmd /c cd /d C:\path\to\bellhaven-sync && python -m bellhaven run >> data\sync.log 2>&1"
+#
+# The run only queues proposals; nothing is written to the CRM until someone approves it
+# in `python -m bellhaven review`.
