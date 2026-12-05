@@ -1,0 +1,1016 @@
+{
+  "run_at": "2026-12-05T18:47:16Z",
+  "site": {
+    "found": 35,
+    "pages_crawled": 41,
+    "count_claims": [
+      {
+        "page": "https://analyst-assessment-production.up.railway.app/",
+        "count": 35,
+        "text": "35 communities"
+      },
+      {
+        "page": "https://analyst-assessment-production.up.railway.app/communities",
+        "count": 34,
+        "text": "34 communities"
+      }
+    ],
+    "linked_only_outside_directory": [
+      "bellhaven-meadows-of-findlay"
+    ],
+    "warnings": []
+  },
+  "crm": {
+    "accounts": 121,
+    "parent_id": "0015QAPLGS3FVYEEEM",
+    "field_map": {
+      "keys": {
+        "id": "account_id",
+        "name": "name",
+        "parent_id": "parent_id",
+        "street": "billing_street",
+        "city": "billing_city",
+        "state": "billing_state",
+        "zip": "billing_zip",
+        "phone": "phone",
+        "care_type": "care_type",
+        "status": "status",
+        "note": "note",
+        "duplicate_of": "duplicate_of_account",
+        "chow_current": "chow_current_account",
+        "lifetime_revenue": "lifetime_revenue",
+        "outstanding_ar": "outstanding_ar"
+      },
+      "nested_address": "",
+      "observed": [
+        "account_id",
+        "billing_city",
+        "billing_state",
+        "billing_street",
+        "billing_zip",
+        "care_type",
+        "chow_current_account",
+        "created_by_candidate",
+        "duplicate_of_account",
+        "lifetime_revenue",
+        "name",
+        "note",
+        "outstanding_ar",
+        "parent_id",
+        "parent_name",
+        "phone",
+        "status",
+        "updated_at"
+      ]
+    },
+    "api_calls": 15
+  },
+  "stats": {
+    "locations": 35,
+    "facility_accounts": 115,
+    "by_classification": {
+      "Confident match": 14,
+      "Confident match (cosmetic name variant)": 4,
+      "Needs fix": 13,
+      "Missing from CRM": 4
+    },
+    "proposals_by_kind": {
+      "duplicate": 7,
+      "fix": 7,
+      "chow_split": 2,
+      "create": 4,
+      "orphan": 2,
+      "chow_link": 1
+    },
+    "orphans": 3
+  },
+  "locations": [
+    {
+      "slug": "bellhaven-of-maplewood",
+      "name": "Bellhaven of Maplewood",
+      "city": "Maplewood",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-maplewood",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001L3LGR6W69J8DYYV",
+          "name": "Bellhaven of Maplewood",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-new-carlisle",
+      "name": "Bellhaven of New Carlisle",
+      "city": "New Carlisle",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-new-carlisle",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001AQGPZ5G5VRES536",
+          "name": "Bellhaven of New Carlisle",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-wooster",
+      "name": "Bellhaven of Wooster",
+      "city": "Wooster",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-wooster",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001W5G121A7SMRP58M",
+          "name": "Bellhaven of Wooster",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-terrace-of-akron",
+      "name": "Bellhaven Terrace of Akron",
+      "city": "Akron",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-terrace-of-akron",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "0019Y4J61ZBG4R00CD",
+          "name": "Bellhaven Terrace of Akron",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-saline",
+      "name": "Bellhaven of Saline",
+      "city": "Saline",
+      "state": "MI",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-saline",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001MVVAPY6U5TVYRC4",
+          "name": "Bellhaven of Saline",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-goshen",
+      "name": "Bellhaven of Goshen",
+      "city": "Goshen",
+      "state": "IN",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-goshen",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001JQER1RMYKNRLNME",
+          "name": "Bellhaven of Goshen",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-meadville",
+      "name": "Bellhaven of Meadville",
+      "city": "Meadville",
+      "state": "PA",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-meadville",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001KC1NG7EZDEKKA3T",
+          "name": "Bellhaven of Meadville",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-defiance",
+      "name": "Bellhaven of Defiance",
+      "city": "Defiance",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-defiance",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001R4PXTUD9R6FNN8V",
+          "name": "Bellhaven of Defiance",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-woods-of-toledo",
+      "name": "Bellhaven Woods of Toledo",
+      "city": "Toledo",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-woods-of-toledo",
+      "care": [
+        "Memory Support"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "0014DHACE6WQU3RMM5",
+          "name": "Bellhaven Woods of Toledo",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-marion",
+      "name": "Bellhaven of Marion",
+      "city": "Marion",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marion",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "0015L38R1Z5947ZZP7",
+          "name": "Bellhaven of Marion",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-kalamazoo",
+      "name": "Bellhaven of Kalamazoo",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kalamazoo",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001NSHWKQD0YJLPQ20",
+          "name": "Bellhaven of Kalamazoo",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-court-of-altoona",
+      "name": "Bellhaven Court of Altoona",
+      "city": "Altoona",
+      "state": "PA",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-court-of-altoona",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "0011D2P3CWSHMF81C8",
+          "name": "Bellhaven Court of Altoona",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-rehabilitation-nursing-of-grove-city",
+      "name": "Bellhaven Rehabilitation & Nursing of Grove City",
+      "city": "Grove City",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-rehabilitation-nursing-of-grove-city",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001TZCSTBZFM6K5BGN",
+          "name": "Bellhaven Rehab and Nursing of Grove City",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match (cosmetic name variant)",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-at-sycamore-ridge",
+      "name": "Bellhaven at Sycamore Ridge",
+      "city": "Miamisburg",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-sycamore-ridge",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "00191H7JR16471SZ34",
+          "name": "Bellhaven of Sycamore Ridge",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match (cosmetic name variant)",
+      "confidence": "high"
+    },
+    {
+      "slug": "the-arbors-at-bellhaven-dayton",
+      "name": "The Arbors at Bellhaven - Dayton",
+      "city": "Dayton",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/the-arbors-at-bellhaven-dayton",
+      "care": [
+        "Memory Support"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "0010KJFP601YNTZVDA",
+          "name": "Arbors at Bellhaven Dayton",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match (cosmetic name variant)",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-healthcare-centre-of-ashland",
+      "name": "Bellhaven Healthcare Centre of Ashland",
+      "city": "Ashland",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-healthcare-centre-of-ashland",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities",
+        "https://analyst-assessment-production.up.railway.app/communities?page=1"
+      ],
+      "accounts": [
+        {
+          "id": "001RJ0D7Z5MAZN5HX5",
+          "name": "Bellhaven Health Care Center of Ashland",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match (cosmetic name variant)",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-port-clinton",
+      "name": "Bellhaven of Port Clinton",
+      "city": "Port Clinton",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001UELXDAKFRKB8932",
+          "name": "Bellhaven of Port Clinton",
+          "role": "survivor"
+        },
+        {
+          "id": "001JD2MWRA74LTSN24",
+          "name": "Harborview Nursing & Rehab of Port Clinton",
+          "role": "duplicate"
+        }
+      ],
+      "proposals": [
+        "dup:001JD2MWRA74LTSN24:001UELXDAKFRKB8932"
+      ],
+      "notes": [],
+      "classification": "Needs fix: 1 duplicate record(s)"
+    },
+    {
+      "slug": "bellhaven-shores-of-erie",
+      "name": "Bellhaven Shores of Erie",
+      "city": "Erie",
+      "state": "PA",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie",
+      "care": [
+        "Assisted Living",
+        "Memory Support"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001CVBBCSDM7YHN220",
+          "name": "Bellhaven Shores of Erie",
+          "role": "survivor"
+        },
+        {
+          "id": "001BLYF02K97SZLZHH",
+          "name": "Harborview Shores of Erie",
+          "role": "duplicate"
+        }
+      ],
+      "proposals": [
+        "dup:001BLYF02K97SZLZHH:001CVBBCSDM7YHN220"
+      ],
+      "notes": [],
+      "classification": "Needs fix: 1 duplicate record(s)"
+    },
+    {
+      "slug": "bellhaven-of-kettering",
+      "name": "Bellhaven of Kettering",
+      "city": "Kettering",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "0016KTS1UAWBRXS09J",
+          "name": "Kettering Nursing & Rehabilitation",
+          "role": "survivor"
+        },
+        {
+          "id": "001WR41PYNWXCAE2X4",
+          "name": "Kettering Care Centre",
+          "role": "duplicate"
+        },
+        {
+          "id": "001B7XZAA3AFALS9GP",
+          "name": "Kettering Senior Campus",
+          "role": "duplicate"
+        }
+      ],
+      "proposals": [
+        "fix:0016KTS1UAWBRXS09J:50c526b29d",
+        "dup:001WR41PYNWXCAE2X4:0016KTS1UAWBRXS09J",
+        "dup:001B7XZAA3AFALS9GP:0016KTS1UAWBRXS09J"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Rename, Re-parent, 2 duplicate record(s)"
+    },
+    {
+      "slug": "bellhaven-gardens-of-monroe",
+      "name": "Bellhaven Gardens of Monroe",
+      "city": "Monroe",
+      "state": "MI",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001U1750VLVJAGG1S5",
+          "name": "Bellhaven Gardens of Monroe",
+          "role": "survivor"
+        },
+        {
+          "id": "00159PL81N38KM4FHM",
+          "name": "Monroe Gardens Care Center",
+          "role": "duplicate"
+        },
+        {
+          "id": "0011AB44D05WLA9HTX",
+          "name": "Cedar Trail of Monroe",
+          "role": "duplicate"
+        }
+      ],
+      "proposals": [
+        "dup:00159PL81N38KM4FHM:001U1750VLVJAGG1S5",
+        "dup:0011AB44D05WLA9HTX:001U1750VLVJAGG1S5"
+      ],
+      "notes": [],
+      "classification": "Needs fix: 2 duplicate record(s)"
+    },
+    {
+      "slug": "bellhaven-of-tiffin",
+      "name": "Bellhaven of Tiffin",
+      "city": "Tiffin",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-tiffin",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001U6RW32TY0WSXZZB",
+          "name": "Bellhaven of Tiffin",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "chow:001U6RW32TY0WSXZZB:0015QAPLGS3FVYEEEM"
+      ],
+      "notes": [],
+      "classification": "Needs fix: CHOW (billing SOP)"
+    },
+    {
+      "slug": "bellhaven-of-marietta",
+      "name": "Bellhaven of Marietta",
+      "city": "Marietta",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marietta",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001A34WFSUYHCRBLFT",
+          "name": "Bellhaven of Marietta",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "chow:001A34WFSUYHCRBLFT:0015QAPLGS3FVYEEEM"
+      ],
+      "notes": [],
+      "classification": "Needs fix: CHOW (billing SOP)"
+    },
+    {
+      "slug": "bellhaven-crossings-of-lima",
+      "name": "Bellhaven Crossings of Lima",
+      "city": "Lima",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-crossings-of-lima",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001LGFPBJY4N9MB6KL",
+          "name": "Bellhaven Crossings of Lima",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:001LGFPBJY4N9MB6KL:d204e1eb44"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Re-parent"
+    },
+    {
+      "slug": "bellhaven-of-zanesville",
+      "name": "Bellhaven of Zanesville",
+      "city": "Zanesville",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-zanesville",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001H1JMVZWP46D5VUF",
+          "name": "Cedar Trail of Zanesville",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:001H1JMVZWP46D5VUF:60636a2830"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Rename, Re-parent"
+    },
+    {
+      "slug": "bellhaven-of-chagrin-falls",
+      "name": "Bellhaven of Chagrin Falls",
+      "city": "Chagrin Falls",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chagrin-falls",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001RJU1X4NBWC1Q0G7",
+          "name": "Riverbend Manor Care Center",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:001RJU1X4NBWC1Q0G7:4089f6a75f"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Rename"
+    },
+    {
+      "slug": "bellhaven-willow-creek",
+      "name": "Bellhaven Willow Creek",
+      "city": "Portage",
+      "state": "MI",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-willow-creek",
+      "care": [
+        "Memory Support"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "0017MN2JYAJBDS8WQZ",
+          "name": "Sunny Acres Retirement Home",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:0017MN2JYAJBDS8WQZ:f8c4a09320"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Rename"
+    },
+    {
+      "slug": "bellhaven-of-ashtabula",
+      "name": "Bellhaven of Ashtabula",
+      "city": "Ashtabula",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-ashtabula",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001NXP9X46CWEPSLSV",
+          "name": "Bellhaven of Ashtabula",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "medium"
+    },
+    {
+      "slug": "bellhaven-of-owosso",
+      "name": "Bellhaven of Owosso",
+      "city": "Owosso",
+      "state": "MI",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001EGU7BMJ942ZTRE6",
+          "name": "Bellhaven of Owosso",
+          "role": "survivor"
+        },
+        {
+          "id": "001QU150PM4Z15UA71",
+          "name": "Bellhaven of Owosso",
+          "role": "duplicate"
+        }
+      ],
+      "proposals": [
+        "dup:001QU150PM4Z15UA71:001EGU7BMJ942ZTRE6"
+      ],
+      "notes": [],
+      "classification": "Needs fix: 1 duplicate record(s)"
+    },
+    {
+      "slug": "bellhaven-of-portsmouth",
+      "name": "Bellhaven of Portsmouth",
+      "city": "Portsmouth",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-portsmouth",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [
+        {
+          "id": "001CF3LDWVRGL09P4F",
+          "name": "Bellhaven of Portsmouth",
+          "role": "matched"
+        }
+      ],
+      "proposals": [],
+      "notes": [],
+      "classification": "Confident match",
+      "confidence": "high"
+    },
+    {
+      "slug": "bellhaven-of-batavia",
+      "name": "Bellhaven of Batavia",
+      "city": "Batavia",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [],
+      "proposals": [
+        "create:bellhaven-of-batavia"
+      ],
+      "notes": [],
+      "classification": "Missing from CRM"
+    },
+    {
+      "slug": "bellhaven-at-union-square",
+      "name": "Bellhaven at Union Square",
+      "city": "New Albany",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [],
+      "proposals": [
+        "create:bellhaven-at-union-square"
+      ],
+      "notes": [],
+      "classification": "Missing from CRM"
+    },
+    {
+      "slug": "bellhaven-of-carlisle",
+      "name": "Bellhaven of Carlisle",
+      "city": "Carlisle",
+      "state": "PA",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=2"
+      ],
+      "accounts": [],
+      "proposals": [
+        "create:bellhaven-of-carlisle"
+      ],
+      "notes": [],
+      "classification": "Missing from CRM"
+    },
+    {
+      "slug": "amberly-manor",
+      "name": "Amberly Manor",
+      "city": "Hudson",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/amberly-manor",
+      "care": [
+        "Assisted Living"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=3"
+      ],
+      "accounts": [],
+      "proposals": [
+        "create:amberly-manor"
+      ],
+      "notes": [],
+      "classification": "Missing from CRM"
+    },
+    {
+      "slug": "bellhaven-of-chesterton",
+      "name": "Bellhaven of Chesterton",
+      "city": "Chesterton",
+      "state": "IN",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chesterton",
+      "care": [
+        "Short-Term Rehabilitation & Nursing"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/communities?page=3"
+      ],
+      "accounts": [
+        {
+          "id": "0013NUZQHQUEZ8DXEG",
+          "name": "Chesterton Senior Commons",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:0013NUZQHQUEZ8DXEG:daeef4a12b"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Rename"
+    },
+    {
+      "slug": "bellhaven-meadows-of-findlay",
+      "name": "Bellhaven Meadows of Findlay",
+      "city": "Findlay",
+      "state": "OH",
+      "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-meadows-of-findlay",
+      "care": [
+        "Assisted Living",
+        "Memory Support"
+      ],
+      "linked_from": [
+        "https://analyst-assessment-production.up.railway.app/"
+      ],
+      "accounts": [
+        {
+          "id": "001UKEFGADQ8YCZ4YM",
+          "name": "Bellhaven Meadows of Findlay",
+          "role": "matched"
+        }
+      ],
+      "proposals": [
+        "fix:001UKEFGADQ8YCZ4YM:d204e1eb44"
+      ],
+      "notes": [],
+      "classification": "Needs fix: Re-parent"
+    }
+  ],
+  "orphans": [
+    {
+      "id": "00116ETS45BL7DTQP7",
+      "name": "Bellhaven Care Center of Alliance",
+      "city": "Alliance",
+      "state": "OH",
+      "proposals": [
+        "orphan:00116ETS45BL7DTQP7"
+      ],
+      "classification": "Not on website: flag for review"
+    },
+    {
+      "id": "0016PVXH4B25HWR7QE",
+      "name": "Bellhaven of Coldwater",
+      "city": "Coldwater",
+      "state": "MI",
+      "proposals": [
+        "orphan:0016PVXH4B25HWR7QE"
+      ],
+      "classification": "Not on website: flag for review"
+    },
+    {
+      "id": "001SXSF4ELF0Z2LGDM",
+      "name": "Bellhaven of Sandusky",
+      "city": "Sandusky",
+      "state": "OH",
+      "proposals": [
+        "chowlink:001SXSF4ELF0Z2LGDM:0017JP8Z1UQ763BVK3"
+      ],
+      "classification": "Not on website: sold (CHOW link)"
+    }
+  ],
+  "ledger": {
+    "new": 23,
+    "refreshed": 0,
+    "skipped_decided": 0,
+    "superseded": 0
+  }
+}
