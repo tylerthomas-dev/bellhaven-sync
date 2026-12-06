@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T18:47:16Z",
+  "run_at": "2026-12-06T18:44:03Z",
   "site": {
     "found": 35,
     "pages_crawled": 41,
@@ -1008,8 +1008,8 @@
     }
   ],
   "ledger": {
-    "new": 23,
-    "refreshed": 0,
+    "new": 0,
+    "refreshed": 23,
     "skipped_decided": 0,
     "superseded": 0
   }
