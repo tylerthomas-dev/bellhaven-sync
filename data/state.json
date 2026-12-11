@@ -302,7 +302,7 @@
           "fields": {
             "duplicate_of": "001UELXDAKFRKB8932",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 001UELXDAKFRKB8932 (Bellhaven of Port Clinton); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 001UELXDAKFRKB8932 (Bellhaven of Port Clinton); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton."
           }
         }
       ],
@@ -319,8 +319,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -628,7 +628,7 @@
           "fields": {
             "duplicate_of": "001CVBBCSDM7YHN220",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 001CVBBCSDM7YHN220 (Bellhaven Shores of Erie); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 001CVBBCSDM7YHN220 (Bellhaven Shores of Erie); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie."
           }
         }
       ],
@@ -645,8 +645,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -888,7 +888,7 @@
           "fields": {
             "name": "Bellhaven of Kettering",
             "parent_id": "0015QAPLGS3FVYEEEM",
-            "note_append": "[bellhaven-sync 2026-12-10] Renamed from 'Kettering Nursing & Rehabilitation'; re-parented from (none) to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
+            "note_append": "[bellhaven-sync 2026-12-11] Renamed from 'Kettering Nursing & Rehabilitation'; re-parented from (none) to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
           }
         }
       ],
@@ -910,8 +910,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -1218,7 +1218,7 @@
           "fields": {
             "duplicate_of": "0016KTS1UAWBRXS09J",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 0016KTS1UAWBRXS09J (Kettering Nursing & Rehabilitation); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 0016KTS1UAWBRXS09J (Kettering Nursing & Rehabilitation); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
           }
         }
       ],
@@ -1235,8 +1235,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -1543,7 +1543,7 @@
           "fields": {
             "duplicate_of": "0016KTS1UAWBRXS09J",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 0016KTS1UAWBRXS09J (Kettering Nursing & Rehabilitation); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 0016KTS1UAWBRXS09J (Kettering Nursing & Rehabilitation); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering."
           }
         }
       ],
@@ -1560,8 +1560,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -1868,7 +1868,7 @@
           "fields": {
             "duplicate_of": "001U1750VLVJAGG1S5",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 001U1750VLVJAGG1S5 (Bellhaven Gardens of Monroe); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 001U1750VLVJAGG1S5 (Bellhaven Gardens of Monroe); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe."
           }
         }
       ],
@@ -1885,8 +1885,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -2193,7 +2193,7 @@
           "fields": {
             "duplicate_of": "001U1750VLVJAGG1S5",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 001U1750VLVJAGG1S5 (Bellhaven Gardens of Monroe); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 001U1750VLVJAGG1S5 (Bellhaven Gardens of Monroe); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe."
           }
         }
       ],
@@ -2210,8 +2210,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -2447,7 +2447,7 @@
             "phone": "(260) 589-2589",
             "care_type": "Skilled Nursing",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] New account after change of ownership; predecessor account 001U6RW32TY0WSXZZB (Cedar Trail Communities) keeps AR $12,400. Source: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-tiffin."
+            "note": "[bellhaven-sync 2026-12-11] New account after change of ownership; predecessor account 001U6RW32TY0WSXZZB (Cedar Trail Communities) keeps AR $12,400. Source: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-tiffin."
           }
         },
         {
@@ -2476,8 +2476,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -2713,7 +2713,7 @@
             "phone": "(614) 337-1967",
             "care_type": "Skilled Nursing",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] New account after change of ownership; predecessor account 001A34WFSUYHCRBLFT (Cedar Trail Communities) keeps AR $3,800. Source: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marietta."
+            "note": "[bellhaven-sync 2026-12-11] New account after change of ownership; predecessor account 001A34WFSUYHCRBLFT (Cedar Trail Communities) keeps AR $3,800. Source: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marietta."
           }
         },
         {
@@ -2742,8 +2742,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -2970,7 +2970,7 @@
           "account_id": "001LGFPBJY4N9MB6KL",
           "fields": {
             "parent_id": "0015QAPLGS3FVYEEEM",
-            "note_append": "[bellhaven-sync 2026-12-10] Re-parented from Harborview Care Group to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-crossings-of-lima."
+            "note_append": "[bellhaven-sync 2026-12-11] Re-parented from Harborview Care Group to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-crossings-of-lima."
           }
         }
       ],
@@ -2987,8 +2987,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -3217,7 +3217,7 @@
           "fields": {
             "name": "Bellhaven of Zanesville",
             "parent_id": "0015QAPLGS3FVYEEEM",
-            "note_append": "[bellhaven-sync 2026-12-10] Renamed from 'Cedar Trail of Zanesville'; re-parented from Cedar Trail Communities to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-zanesville."
+            "note_append": "[bellhaven-sync 2026-12-11] Renamed from 'Cedar Trail of Zanesville'; re-parented from Cedar Trail Communities to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-zanesville."
           }
         }
       ],
@@ -3239,8 +3239,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -3460,7 +3460,7 @@
           "account_id": "001RJU1X4NBWC1Q0G7",
           "fields": {
             "name": "Bellhaven of Chagrin Falls",
-            "note_append": "[bellhaven-sync 2026-12-10] Renamed from 'Riverbend Manor Care Center' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chagrin-falls."
+            "note_append": "[bellhaven-sync 2026-12-11] Renamed from 'Riverbend Manor Care Center' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chagrin-falls."
           }
         }
       ],
@@ -3472,8 +3472,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -3693,7 +3693,7 @@
           "account_id": "0017MN2JYAJBDS8WQZ",
           "fields": {
             "name": "Bellhaven Willow Creek",
-            "note_append": "[bellhaven-sync 2026-12-10] Renamed from 'Sunny Acres Retirement Home' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-willow-creek."
+            "note_append": "[bellhaven-sync 2026-12-11] Renamed from 'Sunny Acres Retirement Home' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-willow-creek."
           }
         }
       ],
@@ -3705,8 +3705,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -4012,7 +4012,7 @@
           "fields": {
             "duplicate_of": "001EGU7BMJ942ZTRE6",
             "status": "Inactive",
-            "note_append": "[bellhaven-sync 2026-12-10] Duplicate of 001EGU7BMJ942ZTRE6 (Bellhaven of Owosso); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso."
+            "note_append": "[bellhaven-sync 2026-12-11] Duplicate of 001EGU7BMJ942ZTRE6 (Bellhaven of Owosso); same address as https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso."
           }
         }
       ],
@@ -4029,8 +4029,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -4170,14 +4170,14 @@
             "phone": "(231) 698-3092",
             "care_type": "Skilled Nursing",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia."
+            "note": "[bellhaven-sync 2026-12-11] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia."
           }
         }
       ],
       "preconditions": [],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -4405,14 +4405,14 @@
             "phone": "(330) 519-9639",
             "care_type": "Assisted Living",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square."
+            "note": "[bellhaven-sync 2026-12-11] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square."
           }
         }
       ],
       "preconditions": [],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -4709,14 +4709,14 @@
             "phone": "(260) 386-7765",
             "care_type": "Skilled Nursing",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle."
+            "note": "[bellhaven-sync 2026-12-11] Created from https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle."
           }
         }
       ],
       "preconditions": [],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -4944,14 +4944,14 @@
             "phone": "(330) 228-4392",
             "care_type": "Assisted Living",
             "status": "Active",
-            "note": "[bellhaven-sync 2026-12-10] Created from https://analyst-assessment-production.up.railway.app/communities/amberly-manor."
+            "note": "[bellhaven-sync 2026-12-11] Created from https://analyst-assessment-production.up.railway.app/communities/amberly-manor."
           }
         }
       ],
       "preconditions": [],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -5171,7 +5171,7 @@
           "account_id": "0013NUZQHQUEZ8DXEG",
           "fields": {
             "name": "Bellhaven of Chesterton",
-            "note_append": "[bellhaven-sync 2026-12-10] Renamed from 'Chesterton Senior Commons' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chesterton."
+            "note_append": "[bellhaven-sync 2026-12-11] Renamed from 'Chesterton Senior Commons' per https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chesterton."
           }
         }
       ],
@@ -5183,8 +5183,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -5412,7 +5412,7 @@
           "account_id": "001UKEFGADQ8YCZ4YM",
           "fields": {
             "parent_id": "0015QAPLGS3FVYEEEM",
-            "note_append": "[bellhaven-sync 2026-12-10] Re-parented from (none) to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-meadows-of-findlay."
+            "note_append": "[bellhaven-sync 2026-12-11] Re-parented from (none) to Bellhaven Senior Living per https://analyst-assessment-production.up.railway.app/communities/bellhaven-meadows-of-findlay."
           }
         }
       ],
@@ -5429,8 +5429,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -5586,7 +5586,7 @@
           "account_id": "00116ETS45BL7DTQP7",
           "fields": {
             "status": "Needs Review",
-            "note_append": "[bellhaven-sync 2026-12-10] Not listed on the Bellhaven website (https://analyst-assessment-production.up.railway.app, 35 communities checked). Verify closure or sale before changing parent."
+            "note_append": "[bellhaven-sync 2026-12-11] Not listed on the Bellhaven website (https://analyst-assessment-production.up.railway.app, 35 communities checked). Verify closure or sale before changing parent."
           }
         }
       ],
@@ -5603,8 +5603,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -5760,7 +5760,7 @@
           "account_id": "0016PVXH4B25HWR7QE",
           "fields": {
             "status": "Needs Review",
-            "note_append": "[bellhaven-sync 2026-12-10] Not listed on the Bellhaven website (https://analyst-assessment-production.up.railway.app, 35 communities checked). Verify closure or sale before changing parent."
+            "note_append": "[bellhaven-sync 2026-12-11] Not listed on the Bellhaven website (https://analyst-assessment-production.up.railway.app, 35 communities checked). Verify closure or sale before changing parent."
           }
         }
       ],
@@ -5777,8 +5777,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -6037,8 +6037,8 @@
         }
       ],
       "status": "pending",
-      "updated_at": "2026-12-10T00:54:53Z",
-      "last_seen_at": "2026-12-10T00:54:53Z",
+      "updated_at": "2026-12-11T03:25:58Z",
+      "last_seen_at": "2026-12-11T03:25:58Z",
       "created_at": "2026-12-05T18:47:16Z",
       "decision": null,
       "result": null,
@@ -6091,6 +6091,16 @@
       "accounts": 121,
       "proposals": 23,
       "at": "2026-12-10T00:54:53Z",
+      "new": 0,
+      "refreshed": 23,
+      "skipped_decided": 0,
+      "superseded": 0
+    },
+    {
+      "locations": 35,
+      "accounts": 121,
+      "proposals": 23,
+      "at": "2026-12-11T03:25:58Z",
       "new": 0,
       "refreshed": 23,
       "skipped_decided": 0,
